@@ -7,7 +7,7 @@
 |Name|Type|Info|
 |----|----|----|
 |user_id|Integer||
-|username|String||
+|email|String||
 |password|String||
 |first_name|String||
 |last_name|String||
@@ -23,9 +23,9 @@
 |Name|Type|Info|
 |----|----|----|
 |user_id|Integer||
-|access_token|String||
-|created_on|Date||
-|expires_in|Date||
+|access_token|UDID||
+|created_on|Instant||
+|expires_in|Instant||
 
 #### Product Categories
 
@@ -54,6 +54,7 @@
 
 |Name|Type|Info|
 |----|----|----|
+|user_id|Integer||
 |product_id|Integer||
 |price|BigDecimal||
 |tax|BigDecimal||
@@ -64,6 +65,7 @@
 
 |Name|Type|Info|
 |----|----|----|
+|user_id|Integer||
 |order_id|Integer||
 |order_date|Integer||
 |amount|BigDecimal||
